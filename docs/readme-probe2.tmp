@@ -1,0 +1,5 @@
+| Method | Path | Description |
+| --- | --- | --- |
+| `GET` | `/api/health` | `{ ok, name, version, uptimeSeconds, allowSceneFiles, templates }` |
+| `POST` | `/api/jobs` | Create a job -> `201 { job }` |
+| `DELETE` | `/api/jobs/:id` | Cancel -> `202 { outcome, job }` |
