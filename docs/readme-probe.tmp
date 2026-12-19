@@ -1,0 +1,5 @@
+```bash
+curl -s -X POST http://127.0.0.1:4310/api/jobs \
+  -H 'content-type: application/json' \
+  -d '{"title":"Launch","template":"launch"}'
+```
