@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.reelforge/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+/tmp/
+/test-output/
+
+# Generated demo media (rebuilt by `npm run demo` and uploaded by CI)
+docs/demo/
+docs/assets/*.gif
