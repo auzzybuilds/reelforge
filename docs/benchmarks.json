@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-12-19T15:58:35.454Z",
+  "environment": {
+    "cpu": "Intel(R) Xeon(R) E-2386G CPU @ 3.50GHz",
+    "cores": 2,
+    "memoryGb": 3.8,
+    "platform": "linux 7.0.0-38-generic (x64)",
+    "node": "v24.22.1",
+    "ffmpeg": "ffmpeg version N-130314-g0fdbea2f63-20261219 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "render": {
+    "frames": 90,
+    "crf": 20
+  },
+  "renders": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "frames": 90,
+      "workers": 1,
+      "crf": 20,
+      "elapsedMs": 44977,
+      "renderFps": 2,
+      "bytes": 383983,
+      "output": "/tmp/reelforge-bench-ye3eb5/bench-w1.mp4"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "frames": 90,
+      "workers": 2,
+      "crf": 20,
+      "elapsedMs": 23339,
+      "renderFps": 3.86,
+      "bytes": 383983,
+      "output": "/tmp/reelforge-bench-LqMMyd/bench-w2.mp4"
+    }
+  ],
+  "throughput": {
+    "clips": 4,
+    "framesPerClip": 45,
+    "concurrency": 2,
+    "width": 1920,
+    "height": 1080,
+    "totalMs": 61043,
+    "clipsPerMinute": 3.93,
+    "failed": 0
+  }
+}
