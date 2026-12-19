@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reelforge Studio</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <div class="glow glow-a" aria-hidden="true"></div>
+    <div class="glow glow-b" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <h1>Reelforge Studio</h1>
+          <p>Code-first video renders</p>
+        </div>
+      </div>
+      <div class="conn" id="conn" data-state="connecting">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="conn-text">Connecting</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Start a render</h2>
+          <p>Pick a starter template. The job runs in the background and its MP4 appears below.</p>
+        </div>
+        <div id="templates" class="templates"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head row">
+          <h2>Jobs</h2>
+          <div id="stats" class="stats"></div>
+        </div>
+        <div id="jobs" class="jobs"></div>
+        <div id="empty" class="empty" hidden>
+          No jobs yet. Render a template to see live progress here.
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>
