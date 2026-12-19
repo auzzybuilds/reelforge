@@ -1,0 +1,59 @@
+{
+  "name": "reelforge",
+  "version": "0.1.0",
+  "description": "Code-first video render service: typed TypeScript scenes to MP4, with a job queue, live progress and a small studio.",
+  "license": "MIT",
+  "author": "Auzzy (https://github.com/auzzybuilds)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "bin": {
+    "reelforge": "dist/cli/index.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/copy-assets.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "node --import tsx --test --test-concurrency=1 'test/unit/*.test.ts' 'test/e2e/*.test.ts'",
+    "test:unit": "node --import tsx --test 'test/unit/*.test.ts'",
+    "test:e2e": "node --import tsx --test --test-concurrency=1 'test/e2e/*.test.ts'",
+    "render": "node --import tsx src/cli/index.ts render",
+    "preview": "node --import tsx src/cli/index.ts preview",
+    "doctor": "node --import tsx src/cli/index.ts doctor",
+    "serve": "node --import tsx src/cli/index.ts serve",
+    "demo": "node --import tsx scripts/render-demos.ts",
+    "bench": "node --import tsx scripts/bench.ts",
+    "setup": "playwright-core install chromium"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1",
+    "ws": "^8.23.4"
+  },
+  "optionalDependencies": {
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.0",
+    "@types/ws": "^8.18.0",
+    "eslint": "^9.39.0",
+    "globals": "^16.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.0",
+    "typescript-eslint": "^8.50.0"
+  }
+}
