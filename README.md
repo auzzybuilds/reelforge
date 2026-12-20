@@ -2,7 +2,7 @@
 
 **Code-first video rendering: write a typed scene definition in TypeScript, get a finished MP4 — and run renders as background jobs with live progress.**
 
-[![CI](https://github.com/auzzybuilds/reelforge/actions/workflows/ci.yml/badge.svg)](https://github.com/auzzybuilds/reelforge/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/reelforge/actions/workflows/ci.yml/badge.svg)](https://github.com/verkstaddev/reelforge/actions/workflows/ci.yml)
 
 Reelforge is a small library and service. A video is plain data: scenes, layers (text, shapes, images),
 keyframes, easing presets and transitions. Headless Chromium (through Playwright) paints one frame at a

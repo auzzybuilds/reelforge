@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Code-first video render service: typed TypeScript scenes to MP4, with a job queue, live progress and a small studio.",
   "license": "MIT",
-  "author": "Auzzy (https://github.com/auzzybuilds)",
+  "author": "Auzzy (https://github.com/verkstaddev)",
   "type": "module",
   "engines": {
     "node": ">=22.13"
